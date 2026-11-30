@@ -1,4 +1,4 @@
-<im
+<img
   src="./fondo-dia-noche.svg"
   alt="Paisaje 8-bit con esqueleto corriendo y ciclo día-noche"
   width="100%"
