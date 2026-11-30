@@ -1,3 +1,8 @@
+<img
+  src="./fondo-dia-noche.svg"
+  alt="Paisaje 8-bit con esqueleto corriendo y ciclo de día a noche"
+  width="100%"
+/>
 
 <p align="center">
   <a href="https://zzever.github.io/" title="Visita mi sitio">
