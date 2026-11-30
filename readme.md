@@ -2,6 +2,8 @@
 <p align="center">
   <a href="https://zzever.github.io/" title="Visita mi sitio">
     <img src="https://github.com/user-attachments/assets/1bbc8d03-4b0f-47da-849f-5ead3a55c50a" alt="Visita mi sitio" width="600">
+     <img src="blob:https://chatgpt.com/97d2ea74-26d7-49c5-9d0c-b56b46b35428" alt="Visita mi sitio" width="600">
+     <img src="blob:https://chatgpt.com/f8802e24-0f78-4fa9-aedf-dacb534ca775" alt="Visita mi sitio" width="600">
   </a>
 </p>
 
