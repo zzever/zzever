@@ -3,7 +3,6 @@
   alt="Paisaje 8-bit con esqueleto corriendo y ciclo de día a noche"
   width="100%"
 />
-
 <p align="center">
   <a href="https://zzever.github.io/" title="Visita mi sitio">
     <img src="https://github.com/user-attachments/assets/1bbc8d03-4b0f-47da-849f-5ead3a55c50a" alt="Visita mi sitio" width="600">
