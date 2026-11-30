@@ -2,9 +2,8 @@
 <p align="center">
   <a href="https://zzever.github.io/" title="Visita mi sitio">
     <img src="https://github.com/user-attachments/assets/1bbc8d03-4b0f-47da-849f-5ead3a55c50a" alt="Visita mi sitio" width="600">
-  </a>
 </p>
-
+  </a>
 ## Scripts
 
 Userscripts (`.user.js`) para navegador web con complemento del tipo: Userscripts, Violentmonkey o Tampermonkey.
@@ -24,3 +23,4 @@ SÓLO iOS
 | [google-maps-apple-maps.user.js](google-maps-apple-maps.user.js) | Abre los enlaces de Google Maps en Apple Maps (`maps://`). |
 | [pelis-series-fusion.user.js](pelis-series-fusion.user.js) | En IMDb, FilmAffinity, Netflix, Prime Video, Disney+, Max y Filmin toma el título y abre su búsqueda en Fusion. |
 | [youtube-tubepip.user.js](youtube-tubepip.user.js) | Redirige cualquier vídeo de YouTube al reproductor TubePiP. |
+<p align="center"><img src="https://i.postimg.cc/wjC5xhpR/f8802e24-0f78-4fa9-aedf-dacb534ca775.png" alt="Visita mi sitio" width="600"></p>
