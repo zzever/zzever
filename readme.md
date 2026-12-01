@@ -1,7 +1,7 @@
 <p align="center"><img
   src="./fondo-dia-noche.gif"
   alt="Ciclo animado de día y noche con esqueleto runner 8-bit"
-  width="37%"
+  width="67%"
 /></p>
 <p align="center">
   <a href="https://zzever.github.io/" title="Visita mi sitio">
