@@ -1,11 +1,11 @@
 <p align="center"><img
   src="./fondo-dia-noche.gif"
   alt="Ciclo animado de día y noche con esqueleto runner 8-bit"
-  width="67%"
+  width="37%"
 /></p>
 <p align="center">
   <a href="https://zzever.github.io/" title="Visita mi sitio">
-    <img src="./fondo-dia-noche.gif"/>" alt="Visita mi sitio" width="300">
+    <img src="./absolute-cinema.gif" alt="Visita mi sitio" width="373"/>
 </p>
   </a>
 ## Scripts
