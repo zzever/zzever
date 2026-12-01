@@ -1,6 +1,6 @@
 <img
-  src="./fondo-dia-noche.svg"
-  alt="Paisaje 8-bit con esqueleto corriendo y ciclo día-noche"
+  src="./fondo-dia-noche.gif"
+  alt="Ciclo animado de día y noche con esqueleto runner 8-bit"
   width="100%"
 />
 <p align="center">
