@@ -8,23 +8,12 @@
     <img src="./absolute-cinema.gif" alt="Visita mi sitio" width="373"/>
 </p>
   </a>
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="180">
 
-  <rect width="100%" height="100%" fill="#10091c"/>
-
-  <text x="500" y="100"
-        text-anchor="middle"
-        font-family="Orbitron, sans-serif"
-        font-size=" sixty"
-        font-weight="bold"
-        fill="#c084fc">
      Scripts
 
 Userscripts (`.user.js`) para navegador web con complemento del tipo: Userscripts, Violentmonkey o Tampermonkey.
 
-  </text>
-</svg>
+
 | Script | Qué hace |
 | --- | --- |
 | [anti-anuncios.user.js](anti-anuncios.user.js) | Oculta banners, pop-ups e iframes publicitarios comunes y elimina los overlays que reaparecen. |
